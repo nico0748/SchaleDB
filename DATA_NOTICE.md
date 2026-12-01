@@ -3,6 +3,33 @@
 このリポジトリは [SchaleDB](https://schaledb.com/) の個人フォークです。
 本ファイルは、フォーク側で行ったデータ・画像の更新について記録するものです。
 
+## 2026-12-01 更新（wikiru から新生徒を追加）
+
+ブルアカ攻略 wikiru（`https://bluearchive.wikiru.jp/`）のキャラクター一覧（283行）と突き合わせ、
+本フォーク未登録の **2名** を wikiru の各生徒ページから取り込みました（`tools/wikiru_sync.py`）。
+
+- 生徒数: 281件 → **283件**（全言語。他言語ファイルにも日本語のまま追加）
+
+| Id（仮） | 名前 | ★ | 学校 | 部活 | 攻撃 | 防御 | 武器 | 役割 |
+|---|---|---|---|---|---|---|---|---|
+| 10154 | ウララ | 3 | WildHunt | ArtCouncil（芸術評議会） | Pierce | Unarmed | HG | Supporter / Back |
+| 10155 | マナミ | 3 | WildHunt | ArtCouncil | Sonic | Unarmed | SMG | Tanker / Front |
+
+いずれも `"Source": "wikiru"` / `"DataPartial": true` を持つ**部分データ**です。
+`IsReleased` は `[true, false, false]`（日本のみ）。localization の `Club` に `ArtCouncil`（芸術評議会、全言語とも日本語表記）を追加しました。
+
+### 取れなかった項目
+
+2026-11-22 と同じ（スキル `Effects`、通常攻撃は同武器種から流用、加入時セリフ、贈り物・家具、`MemoryLobbyBGM`、弾数・弾コスト、`Size`）。
+加えて、2名ともメモロビ解放ランクが wikiru に記載が無く `MemoryLobby` は空です（ロビー画像自体は取得済み）。
+ウララの EX スキルアイコンは wikiru 上で共通アイコン（`COMMON_SKILLICON_COSTOVERLOAD`）です。
+
+### 追加画像
+
+- `images/student/{icon,portrait,lobby,collection}/10154.webp`, `10155.webp`（collection は立ち絵頭部の仮切り抜き）
+- `images/weapon/weapon_icon_ch0339.webp`, `weapon_icon_ch0340.webp`
+- `images/skill/SKILLICON_CH0339_EXSKILL.webp`, `COMMON_SKILLICON_COSTOVERLOAD.webp`
+
 ## 2026-11-22 更新（wikiru から新生徒を追加）
 
 ブルアカ攻略 wikiru（`https://bluearchive.wikiru.jp/`）のキャラクター一覧（281行）と突き合わせ、

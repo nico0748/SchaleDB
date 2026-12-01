@@ -136,7 +136,8 @@
         "PublishingDepartment": "Publishing Department",
         "FoxSquad": "FOX Squad",
         "DivingClub": "Diving Club",
-        "Class183": "183号特別クラス"
+        "Class183": "183号特別クラス",
+        "ArtCouncil": "芸術評議会"
     },
     "BossFaction": {
         "Decagrammaton": "Decagrammaton",
