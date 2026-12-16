@@ -3,6 +3,36 @@
 このリポジトリは [SchaleDB](https://schaledb.com/) の個人フォークです。
 本ファイルは、フォーク側で行ったデータ・画像の更新について記録するものです。
 
+## 2026-12-16 更新（wikiru から衣装違い1名を追加）
+
+ブルアカ攻略 wikiru（`https://bluearchive.wikiru.jp/`）のキャラクター一覧（284行）と突き合わせ、
+本フォーク未登録の **1名** を wikiru の生徒ページから取り込みました（`tools/wikiru_sync.py`）。
+
+- 生徒数: 283件 → **284件**（全言語。他言語ファイルにも日本語のまま追加）
+
+| Id（仮） | 名前 | ★ | 学校 | 部活 | 攻撃 | 防御 | 武器 | 役割 |
+|---|---|---|---|---|---|---|---|---|
+| 20064 | シミコ（マジカル） | 3 | Trinity | BookClub | Explosion | LightArmor | AR | DamageDealer / Middle |
+
+`"Source": "wikiru"` / `"DataPartial": true` を持つ**部分データ**です。`IsReleased` は `[true, false, false]`（日本のみ）。
+
+### 取れなかった項目
+
+2026-11-22 と同じ（スキル `Effects`、通常攻撃は同武器種から流用、加入時セリフ、贈り物・家具、`MemoryLobbyBGM`、弾数・弾コスト、`Size`）。
+メモロビ解放ランクは wikiru に記載が無く `MemoryLobby` は空です（ロビー画像自体は取得済み）。
+固有武器アイコンは wikiru 上で元のシミコと同じ `weapon_icon_26004` のため、既存画像を流用しています。
+EX スキルアイコンは wikiru 上で共通アイコン（`COMMON_SKILLICON_CIRCLE`）です。
+
+### 追加画像
+
+- `images/student/{icon,portrait,lobby,collection}/20064.webp`（collection は立ち絵頭部の仮切り抜き）
+- `images/skill/SKILLICON_CH0327_PUBLICSKILL.webp`
+
+### ツールの修正
+
+- wikiru が一時的に返す確認ページ（「One moment, please...」）をキャッシュせず、時間を置いて取り直すようにした
+- 固有武器ステータス表の「-」（上がらない項目。例: アタッカーの治癒力）を 0 として扱うようにした
+
 ## 2026-12-01 更新（wikiru から新生徒を追加）
 
 ブルアカ攻略 wikiru（`https://bluearchive.wikiru.jp/`）のキャラクター一覧（283行）と突き合わせ、
