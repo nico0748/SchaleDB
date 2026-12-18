@@ -176380,5 +176380,868 @@
         "PotentialMaterial": 290,
         "Source": "wikiru",
         "DataPartial": true
+    },
+    "10154": {
+        "Id": 10154,
+        "IsReleased": [
+            true,
+            false,
+            false
+        ],
+        "DefaultOrder": 281,
+        "PathName": "urara",
+        "DevName": "CH0340",
+        "Name": "ウララ",
+        "Icon": null,
+        "SearchTags": [],
+        "School": "WildHunt",
+        "Club": "ArtCouncil",
+        "StarGrade": 3,
+        "SquadType": "Support",
+        "TacticRole": "Supporter",
+        "Summons": [],
+        "Position": "Back",
+        "BulletType": "Pierce",
+        "ArmorType": "Unarmed",
+        "StreetBattleAdaptation": 2,
+        "OutdoorBattleAdaptation": 0,
+        "IndoorBattleAdaptation": 4,
+        "WeaponType": "HG",
+        "WeaponImg": "weapon_icon_ch0340",
+        "Cover": false,
+        "Size": "Medium",
+        "Equipment": [
+            "Shoes",
+            "Hairpin",
+            "Necklace"
+        ],
+        "CollectionBG": "BG_WildhuntCampusPlaza_Night_Collection",
+        "FamilyName": "雲林院",
+        "PersonalName": "ウララ",
+        "SchoolYear": "2年生",
+        "CharacterAge": "16歳",
+        "Birthday": "7月28日",
+        "FamilyNameRuby": "うんりんいん",
+        "PersonalNameRuby": "",
+        "CharacterSSRNew": "",
+        "ProfileIntroduction": "ワイルドハント芸術学院所属、芸術評議会の副会長。\n\n評議会長の補佐として、学院の運営に携わっている。\n穏やかな人柄のため、多くの生徒から慕われているが、どこか謎めいた部分も多い。",
+        "Hobby": "台本収集",
+        "CharacterVoice": "大葵梨央",
+        "BirthDay": "7/28",
+        "Illustrator": "GULIM",
+        "Designer": "GULIM",
+        "CharHeightMetric": "158cm",
+        "CharHeightImperial": null,
+        "StabilityPoint": 1104,
+        "AttackPower1": 239,
+        "AttackPower100": 2393,
+        "MaxHP1": 3005,
+        "MaxHP100": 22461,
+        "DefensePower1": 100,
+        "DefensePower100": 601,
+        "HealPower1": 1671,
+        "HealPower100": 5014,
+        "DodgePoint": 1058,
+        "AccuracyPoint": 778,
+        "CriticalPoint": 259,
+        "CriticalDamageRate": 20000,
+        "AmmoCount": 6,
+        "AmmoCost": 1,
+        "Range": 1000,
+        "SightPoint": 800,
+        "RegenCost": 700,
+        "Skills": {
+            "Normal": {
+                "Effects": [
+                    {
+                        "Type": "Damage",
+                        "Hits": [
+                            10000
+                        ],
+                        "Scale": [
+                            10000
+                        ],
+                        "Block": 1
+                    }
+                ],
+                "Frames": {
+                    "AttackEnterDuration": 45,
+                    "AttackStartDuration": 20,
+                    "AttackEndDuration": 16,
+                    "AttackBurstRoundOverDelay": 20,
+                    "AttackIngDuration": 20,
+                    "AttackReloadDuration": 56
+                }
+            },
+            "Ex": {
+                "Name": "輝く舞台へ",
+                "Icon": "COMMON_SKILLICON_COSTOVERLOAD",
+                "Desc": "味方1人に対して、コストオーバー状態を付与（25秒間）/\n攻撃力を<?1>増加（25秒間）/\n（コストオーバー：生徒が編成可能な最大数まで編成され、誰も退却していない場合、保有コストを最大5コストまで超過して消費可能、\n超過した分はマイナスのコストとして差し引かれます）",
+                "Parameters": [
+                    [
+                        "39.7%",
+                        "45.7%",
+                        "57.6%",
+                        "63.6%",
+                        "75.5%"
+                    ]
+                ],
+                "Cost": [
+                    2,
+                    2,
+                    2,
+                    2,
+                    2
+                ],
+                "Effects": []
+            },
+            "Public": {
+                "Name": "バラの加護",
+                "Icon": "COMMON_SKILLICON_SHIELD",
+                "Desc": "40秒毎に、HPが最も低い味方1人に対して治癒力の<?1>分のシールド効果を発動(18秒間)",
+                "Parameters": [
+                    [
+                        "84.5%",
+                        "88.7%",
+                        "93%",
+                        "109%",
+                        "114%",
+                        "118%",
+                        "135%",
+                        "139%",
+                        "143%",
+                        "160%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "Passive": {
+                "Name": "本当の気持ち",
+                "Icon": "COMMON_SKILLICON_STATBUFF",
+                "Desc": "治癒力を<?1>増加",
+                "Parameters": [
+                    [
+                        "14%",
+                        "14.7%",
+                        "15.4%",
+                        "18.2%",
+                        "18.9%",
+                        "19.6%",
+                        "22.4%",
+                        "23.1%",
+                        "23.8%",
+                        "26.6%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "WeaponPassive": {
+                "Name": "本当の気持ち+",
+                "Icon": "COMMON_SKILLICON_STATBUFF",
+                "Desc": "バフ効果持続力を<?1>増加/\nさらに治癒力を<?2>増加",
+                "Parameters": [
+                    [
+                        "1000",
+                        "1050",
+                        "1100",
+                        "1300",
+                        "1350",
+                        "1400",
+                        "1600",
+                        "1650",
+                        "1700",
+                        "1900"
+                    ],
+                    [
+                        "14%",
+                        "14.7%",
+                        "15.4%",
+                        "18.2%",
+                        "18.9%",
+                        "19.6%",
+                        "22.4%",
+                        "23.1%",
+                        "23.8%",
+                        "26.6%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "ExtraPassive": {
+                "Name": "秘密の花園",
+                "Icon": "COMMON_SKILLICON_WEAPONBUFF",
+                "Desc": "味方の攻撃力を<?1>増加",
+                "Parameters": [
+                    [
+                        "9.1%",
+                        "9.5%",
+                        "10%",
+                        "11.8%",
+                        "12.3%",
+                        "12.7%",
+                        "14.5%",
+                        "15%",
+                        "15.5%",
+                        "17.3%"
+                    ]
+                ],
+                "Effects": []
+            }
+        },
+        "FavorStatType": [
+            "HealPower",
+            "MaxHP"
+        ],
+        "FavorStatValue": [
+            [
+                5,
+                0
+            ],
+            [
+                8,
+                0
+            ],
+            [
+                10,
+                56
+            ],
+            [
+                13,
+                67
+            ],
+            [
+                3,
+                11
+            ],
+            [
+                5,
+                17
+            ],
+            [
+                8,
+                28
+            ]
+        ],
+        "FavorAlts": [],
+        "MemoryLobby": [],
+        "MemoryLobbyBGM": 0,
+        "FurnitureInteraction": [
+            [],
+            [],
+            []
+        ],
+        "FavorItemTags": [],
+        "FavorItemUniqueTags": [],
+        "IsLimited": [
+            0,
+            0,
+            0
+        ],
+        "Weapon": {
+            "Name": "ドラマツルギー",
+            "Desc": "ウララの護身用ピストル。\n\n役者の演技のように、状況に合わせてセミオートとフルオートを使い分けることができる。",
+            "AdaptationType": "Indoor",
+            "AdaptationValue": 1,
+            "AttackPower1": 105,
+            "AttackPower100": 1051,
+            "MaxHP1": 654,
+            "MaxHP100": 6537,
+            "HealPower1": 196,
+            "HealPower100": 1965,
+            "StatLevelUpType": "Standard"
+        },
+        "Gear": {},
+        "SkillExMaterial": [
+            [
+                3100
+            ],
+            [
+                3101,
+                3100,
+                271,
+                180
+            ],
+            [
+                3102,
+                3101,
+                272,
+                181
+            ],
+            [
+                3103,
+                3102,
+                273,
+                182
+            ]
+        ],
+        "SkillExMaterialAmount": [
+            [
+                12
+            ],
+            [
+                12,
+                18,
+                12,
+                31
+            ],
+            [
+                12,
+                18,
+                9,
+                26
+            ],
+            [
+                8,
+                18,
+                9,
+                20
+            ]
+        ],
+        "SkillMaterial": [
+            [
+                4100
+            ],
+            [
+                4100
+            ],
+            [
+                4101,
+                4100
+            ],
+            [
+                4101,
+                271
+            ],
+            [
+                4102,
+                4101,
+                271
+            ],
+            [
+                4102,
+                272,
+                181
+            ],
+            [
+                4103,
+                4102,
+                273,
+                182
+            ],
+            [
+                4103,
+                273,
+                182
+            ]
+        ],
+        "SkillMaterialAmount": [
+            [
+                5
+            ],
+            [
+                8
+            ],
+            [
+                5,
+                12
+            ],
+            [
+                8,
+                5
+            ],
+            [
+                5,
+                12,
+                10
+            ],
+            [
+                8,
+                4,
+                16
+            ],
+            [
+                8,
+                12,
+                4,
+                8
+            ],
+            [
+                12,
+                8,
+                13
+            ]
+        ],
+        "PotentialMaterial": null,
+        "Source": "wikiru",
+        "DataPartial": true
+    },
+    "10155": {
+        "Id": 10155,
+        "IsReleased": [
+            true,
+            false,
+            false
+        ],
+        "DefaultOrder": 282,
+        "PathName": "manami",
+        "DevName": "CH0339",
+        "Name": "マナミ",
+        "Icon": null,
+        "SearchTags": [],
+        "School": "WildHunt",
+        "Club": "ArtCouncil",
+        "StarGrade": 3,
+        "SquadType": "Main",
+        "TacticRole": "Tanker",
+        "Summons": [],
+        "Position": "Front",
+        "BulletType": "Sonic",
+        "ArmorType": "Unarmed",
+        "StreetBattleAdaptation": 4,
+        "OutdoorBattleAdaptation": 0,
+        "IndoorBattleAdaptation": 2,
+        "WeaponType": "SMG",
+        "WeaponImg": "weapon_icon_ch0339",
+        "Cover": true,
+        "Size": "Medium",
+        "Equipment": [
+            "Shoes",
+            "Bag",
+            "Necklace"
+        ],
+        "CollectionBG": "BG_WildhuntCampusPlaza_Night_Collection",
+        "FamilyName": "雲類鷲",
+        "PersonalName": "マナミ",
+        "SchoolYear": "3年生",
+        "CharacterAge": "17歳",
+        "Birthday": "6月19日",
+        "FamilyNameRuby": "うるわし",
+        "PersonalNameRuby": "",
+        "CharacterSSRNew": "",
+        "ProfileIntroduction": "ワイルドハント芸術学院所属、芸術評議会の会長。\n\n貪欲な収集家という一面を持つ。\n本人曰く悪気はないらしいのだが、掴みどころのない性格のため、真意を推し量るのは極めて難しい。",
+        "Hobby": "美術品収集",
+        "CharacterVoice": "内田真礼",
+        "BirthDay": "6/19",
+        "Illustrator": "GULIM",
+        "Designer": "GULIM",
+        "CharHeightMetric": "163cm",
+        "CharHeightImperial": null,
+        "StabilityPoint": 1312,
+        "AttackPower1": 284,
+        "AttackPower100": 2845,
+        "MaxHP1": 2819,
+        "MaxHP100": 47120,
+        "DefensePower1": 169,
+        "DefensePower100": 1016,
+        "HealPower1": 1187,
+        "HealPower100": 3562,
+        "DodgePoint": 225,
+        "AccuracyPoint": 106,
+        "CriticalPoint": 212,
+        "CriticalDamageRate": 20000,
+        "AmmoCount": 20,
+        "AmmoCost": 3,
+        "Range": 350,
+        "SightPoint": 800,
+        "RegenCost": 700,
+        "Skills": {
+            "Normal": {
+                "Effects": [
+                    {
+                        "Type": "Damage",
+                        "Hits": [
+                            1666,
+                            1666,
+                            1667,
+                            1667,
+                            1667,
+                            1667
+                        ],
+                        "Scale": [
+                            10000
+                        ],
+                        "Block": 1
+                    }
+                ],
+                "Frames": {
+                    "AttackEnterDuration": 45,
+                    "AttackStartDuration": 16,
+                    "AttackEndDuration": 16,
+                    "AttackBurstRoundOverDelay": 30,
+                    "AttackIngDuration": 12,
+                    "AttackReloadDuration": 65
+                }
+            },
+            "Ex": {
+                "Name": "感覚の芸術",
+                "Icon": "SKILLICON_CH0339_EXSKILL",
+                "Desc": "残弾をすべて消耗し、敵1人に対して攻撃力の<?1>分のダメージ/\nその後、味方がその敵に与えたダメージは10秒間蓄積されていき、その後蓄積した分の振動タイプのダメージを与えます。\n(ダメージの蓄積は最大でマナミの攻撃力の<?2>分まで)\n(蓄積した分のダメージにおいては、会心が発動しません) 自身の防御力を<?3>増加(18秒間)",
+                "Parameters": [
+                    [
+                        "148%",
+                        "170%",
+                        "192%",
+                        "214%",
+                        "237%"
+                    ],
+                    [
+                        "354%",
+                        "354%",
+                        "407%",
+                        "407%",
+                        "460%"
+                    ],
+                    [
+                        "9.9%",
+                        "10.7%",
+                        "11.4%",
+                        "12.2%",
+                        "12.9%"
+                    ]
+                ],
+                "Cost": [
+                    4,
+                    4,
+                    4,
+                    4,
+                    4
+                ],
+                "Effects": []
+            },
+            "Public": {
+                "Name": "黒鳥の羽ばたき",
+                "Icon": "COMMON_SKILLICON_HEAL",
+                "Desc": "弾薬数が0になった時、すぐにリロード/\n治癒力の<?1>分の回復",
+                "Parameters": [
+                    [
+                        "83.6%",
+                        "87.8%",
+                        "92%",
+                        "108%",
+                        "112%",
+                        "117%",
+                        "133%",
+                        "138%",
+                        "142%",
+                        "158%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "Passive": {
+                "Name": "評議会長の審美眼",
+                "Icon": "COMMON_SKILLICON_DUALBUFF",
+                "Desc": "防御力を<?1>、攻撃力<?2>増加",
+                "Parameters": [
+                    [
+                        "11.2%",
+                        "11.4%",
+                        "11.7%",
+                        "12.8%",
+                        "13.1%",
+                        "13.4%",
+                        "14.5%",
+                        "14.8%",
+                        "15.1%",
+                        "16.2%"
+                    ],
+                    [
+                        "11.2%",
+                        "11.4%",
+                        "11.7%",
+                        "12.8%",
+                        "13.1%",
+                        "13.4%",
+                        "14.5%",
+                        "14.8%",
+                        "15.1%",
+                        "16.2%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "WeaponPassive": {
+                "Name": "評議会長の審美眼+",
+                "Icon": "COMMON_SKILLICON_DUALBUFF",
+                "Desc": "攻撃力を<?1>、防御力を<?2>増加/\nさらに攻撃力を<?3>、防御力を<?4>増加",
+                "Parameters": [
+                    [
+                        "273",
+                        "280",
+                        "287",
+                        "314",
+                        "321",
+                        "328",
+                        "355",
+                        "362",
+                        "369",
+                        "396"
+                    ],
+                    [
+                        "160",
+                        "164",
+                        "168",
+                        "184",
+                        "188",
+                        "192",
+                        "208",
+                        "212",
+                        "216",
+                        "232"
+                    ],
+                    [
+                        "11.2%",
+                        "11.4%",
+                        "11.7%",
+                        "12.8%",
+                        "13.1%",
+                        "13.4%",
+                        "14.5%",
+                        "14.8%",
+                        "15.1%",
+                        "16.2%"
+                    ],
+                    [
+                        "11.2%",
+                        "11.4%",
+                        "11.7%",
+                        "12.8%",
+                        "13.1%",
+                        "13.4%",
+                        "14.5%",
+                        "14.8%",
+                        "15.1%",
+                        "16.2%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "ExtraPassive": {
+                "Name": "気高き黒鳥",
+                "Icon": "COMMON_SKILLICON_STATBUFF",
+                "Desc": "最大HPを<?1>増加/\n自身の現在のHPが50%以上の場合、攻撃力を<?2>増加",
+                "Parameters": [
+                    [
+                        "13.4%",
+                        "14.1%",
+                        "14.7%",
+                        "17.4%",
+                        "18.1%",
+                        "18.8%",
+                        "21.5%",
+                        "22.1%",
+                        "22.8%",
+                        "25.5%"
+                    ],
+                    [
+                        "14.2%",
+                        "14.9%",
+                        "15.6%",
+                        "18.4%",
+                        "19.1%",
+                        "19.8%",
+                        "22.7%",
+                        "23.4%",
+                        "24.1%",
+                        "26.9%"
+                    ]
+                ],
+                "Effects": []
+            }
+        },
+        "FavorStatType": [
+            "MaxHP",
+            "AttackPower"
+        ],
+        "FavorStatValue": [
+            [
+                47,
+                0
+            ],
+            [
+                71,
+                0
+            ],
+            [
+                94,
+                7
+            ],
+            [
+                118,
+                9
+            ],
+            [
+                29,
+                1
+            ],
+            [
+                43,
+                2
+            ],
+            [
+                72,
+                4
+            ]
+        ],
+        "FavorAlts": [],
+        "MemoryLobby": [],
+        "MemoryLobbyBGM": 0,
+        "FurnitureInteraction": [
+            [],
+            [],
+            []
+        ],
+        "FavorItemTags": [],
+        "FavorItemUniqueTags": [],
+        "IsLimited": [
+            0,
+            0,
+            0
+        ],
+        "Weapon": {
+            "Name": "ロートバルト",
+            "Desc": "マナミの愛用するサブマシンガン。\n\n数あるコレクションの中でも、最もマナミのスタイルに合っているらしい。\n気分に合わせてトリガーを使い分け、立ちふさがる相手を翻弄する。",
+            "AdaptationType": "Street",
+            "AdaptationValue": 1,
+            "AttackPower1": 125,
+            "AttackPower100": 1249,
+            "MaxHP1": 1335,
+            "MaxHP100": 13351,
+            "HealPower1": 140,
+            "HealPower100": 1393,
+            "StatLevelUpType": "Standard"
+        },
+        "Gear": {},
+        "SkillExMaterial": [
+            [
+                3100,
+                170
+            ],
+            [
+                3101,
+                3100,
+                171,
+                240
+            ],
+            [
+                3102,
+                3101,
+                172,
+                241
+            ],
+            [
+                3103,
+                3102,
+                173,
+                242
+            ]
+        ],
+        "SkillExMaterialAmount": [
+            [
+                12,
+                16
+            ],
+            [
+                12,
+                18,
+                13,
+                31
+            ],
+            [
+                12,
+                18,
+                11,
+                24
+            ],
+            [
+                8,
+                18,
+                8,
+                19
+            ]
+        ],
+        "SkillMaterial": [
+            [
+                4100
+            ],
+            [
+                4100
+            ],
+            [
+                4101,
+                4100,
+                170
+            ],
+            [
+                4101,
+                171,
+                240
+            ],
+            [
+                4102,
+                4101,
+                171,
+                240
+            ],
+            [
+                4102,
+                172,
+                241
+            ],
+            [
+                4103,
+                4102,
+                173,
+                242
+            ],
+            [
+                4103,
+                173,
+                242
+            ]
+        ],
+        "SkillMaterialAmount": [
+            [
+                5
+            ],
+            [
+                8
+            ],
+            [
+                5,
+                12,
+                5
+            ],
+            [
+                8,
+                5,
+                13
+            ],
+            [
+                5,
+                12,
+                11,
+                18
+            ],
+            [
+                8,
+                3,
+                17
+            ],
+            [
+                8,
+                12,
+                4,
+                8
+            ],
+            [
+                12,
+                8,
+                14
+            ]
+        ],
+        "PotentialMaterial": 170,
+        "Source": "wikiru",
+        "DataPartial": true
     }
 }
