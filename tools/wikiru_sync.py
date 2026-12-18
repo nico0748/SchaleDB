@@ -83,15 +83,18 @@ class Fetcher:
         if wait > 0:
             time.sleep(wait)
         req = urllib.request.Request(url, headers={"User-Agent": UA})
-        for attempt in range(3):
+        for attempt in range(4):
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
                     data = r.read()
+                # サーバ側の一時的な「確認中」ページはキャッシュせず、時間を置いて取り直す
+                if b"<title>One moment, please...</title>" in data[:4000]:
+                    raise RuntimeError("wikiru が一時的な確認ページを返しました")
                 break
             except Exception as e:  # noqa
-                if attempt == 2:
+                if attempt == 3:
                     raise
-                time.sleep(5 * (attempt + 1))
+                time.sleep(10 * (attempt + 1))
         self.last = time.time()
         os.makedirs(os.path.dirname(path), exist_ok=True)
         open(path, "wb").write(data)
@@ -336,7 +339,8 @@ def parse_page(page):
                         w["AdaptationType"] = en
                 w["AdaptationValue"] = 1
             if r and r[0] in STAT and len(r) >= 6:
-                v1, v60 = int(r[1]), int(r[5])
+                # 上がらない項目は wikiru で「-」表記（例: アタッカーの治癒力）→ 0
+                v1, v60 = (0 if r[1] == "-" else int(r[1])), (0 if r[5] == "-" else int(r[5]))
                 k = STAT[r[0]]
                 w[k + "1"] = v1
                 w[k + "100"] = round(v1 + (v60 - v1) * 99 / 59)

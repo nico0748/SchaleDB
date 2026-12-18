@@ -176663,5 +176663,409 @@
         "PotentialMaterial": 170,
         "Source": "wikiru",
         "DataPartial": true
+    },
+    "20064": {
+        "Id": 20064,
+        "IsReleased": [
+            true,
+            false,
+            false
+        ],
+        "DefaultOrder": 283,
+        "PathName": "shimiko_magical",
+        "DevName": "CH0327",
+        "Name": "シミコ（マジカル）",
+        "Icon": null,
+        "SearchTags": [],
+        "School": "Trinity",
+        "Club": "BookClub",
+        "StarGrade": 3,
+        "SquadType": "Main",
+        "TacticRole": "DamageDealer",
+        "Summons": [],
+        "Position": "Middle",
+        "BulletType": "Explosion",
+        "ArmorType": "LightArmor",
+        "StreetBattleAdaptation": 4,
+        "OutdoorBattleAdaptation": 2,
+        "IndoorBattleAdaptation": 0,
+        "WeaponType": "AR",
+        "WeaponImg": "weapon_icon_26004",
+        "Cover": false,
+        "Size": "Medium",
+        "Equipment": [
+            "Hat",
+            "Hairpin",
+            "Watch"
+        ],
+        "CollectionBG": "BG_Trinity_Collection",
+        "FamilyName": "円堂",
+        "PersonalName": "シミコ",
+        "SchoolYear": "1年生",
+        "CharacterAge": "15歳",
+        "Birthday": "11月30日",
+        "FamilyNameRuby": "えんどう",
+        "PersonalNameRuby": "",
+        "CharacterSSRNew": "",
+        "ProfileIntroduction": "トリニティ総合学園所属、図書委員会の司書。こよなく本を愛する少女。\n\nトリニティ自警団の潜入捜査に協力するため、悪の幹部役を引き受けることになった。\nあらゆることに全力で取り組むよう努めている。……文字通り、「あらゆること」に。",
+        "Hobby": "読書、しおりづくり",
+        "CharacterVoice": "富田美憂",
+        "BirthDay": "11/30",
+        "Illustrator": "GumShrew",
+        "Designer": "GumShrew",
+        "CharHeightMetric": "157cm",
+        "CharHeightImperial": null,
+        "StabilityPoint": 1296,
+        "AttackPower1": 294,
+        "AttackPower100": 2944,
+        "MaxHP1": 2088,
+        "MaxHP100": 20870,
+        "DefensePower1": 18,
+        "DefensePower100": 111,
+        "HealPower1": 1501,
+        "HealPower100": 4503,
+        "DodgePoint": 742,
+        "AccuracyPoint": 750,
+        "CriticalPoint": 214,
+        "CriticalDamageRate": 20000,
+        "AmmoCount": 15,
+        "AmmoCost": 3,
+        "Range": 650,
+        "SightPoint": 800,
+        "RegenCost": 700,
+        "Skills": {
+            "Normal": {
+                "Effects": [
+                    {
+                        "Type": "Damage",
+                        "Hits": [
+                            3333,
+                            3333,
+                            3334
+                        ],
+                        "Scale": [
+                            10000
+                        ],
+                        "Block": 1
+                    }
+                ],
+                "Frames": {
+                    "AttackEnterDuration": 66,
+                    "AttackStartDuration": 24,
+                    "AttackEndDuration": 16,
+                    "AttackBurstRoundOverDelay": 40,
+                    "AttackIngDuration": 24,
+                    "AttackReloadDuration": 60
+                }
+            },
+            "Ex": {
+                "Name": "これでとどめよ！",
+                "Icon": "COMMON_SKILLICON_CIRCLE",
+                "Desc": "円形範囲内の敵に対して、攻撃力の<?1>分のダメージ",
+                "Parameters": [
+                    [
+                        "593%",
+                        "682%",
+                        "860%",
+                        "949%",
+                        "1127%"
+                    ]
+                ],
+                "Cost": [
+                    4,
+                    4,
+                    4,
+                    4,
+                    4
+                ],
+                "Effects": []
+            },
+            "Public": {
+                "Name": "悪の騎士団、行くわよ！",
+                "Icon": "SKILLICON_CH0327_PUBLICSKILL",
+                "Desc": "30秒毎に、自身を除く円形範囲内の味方に対して、会心ダメージ抵抗率を16.8%減少(15秒間)し、\n自身の攻撃力を<?1>増加(27秒間)",
+                "Parameters": [
+                    [
+                        "28.7%",
+                        "30.2%",
+                        "31.6%",
+                        "37.3%",
+                        "38.8%",
+                        "40.2%",
+                        "46%",
+                        "47.4%",
+                        "48.8%",
+                        "54.6%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "Passive": {
+                "Name": "ご褒美は何がいいかしら？",
+                "Icon": "COMMON_SKILLICON_WEAPONBUFF",
+                "Desc": "会心ダメージ率を<?1>増加",
+                "Parameters": [
+                    [
+                        "14%",
+                        "14.7%",
+                        "15.4%",
+                        "18.2%",
+                        "18.9%",
+                        "19.6%",
+                        "22.4%",
+                        "23.1%",
+                        "23.8%",
+                        "26.6%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "WeaponPassive": {
+                "Name": "ご褒美は何がいいかしら？+",
+                "Icon": "COMMON_SKILLICON_WEAPONBUFF",
+                "Desc": "会心ダメージを<?1>増加/\nさらに会心ダメージ率を<?2>増加",
+                "Parameters": [
+                    [
+                        "2000",
+                        "2100",
+                        "2200",
+                        "2600",
+                        "2700",
+                        "2800",
+                        "3200",
+                        "3300",
+                        "3400",
+                        "3800"
+                    ],
+                    [
+                        "14%",
+                        "14.7%",
+                        "15.4%",
+                        "18.2%",
+                        "18.9%",
+                        "19.6%",
+                        "22.4%",
+                        "23.1%",
+                        "23.8%",
+                        "26.6%"
+                    ]
+                ],
+                "Effects": []
+            },
+            "ExtraPassive": {
+                "Name": "オモチャ発見♡",
+                "Icon": "COMMON_SKILLICON_EXTRADAMAGE",
+                "Desc": "攻撃時、中型の敵に対して攻撃力の<?1>分の追加ダメージ",
+                "Parameters": [
+                    [
+                        "5%",
+                        "5.2%",
+                        "5.5%",
+                        "6.5%",
+                        "6.7%",
+                        "7%",
+                        "7.9%",
+                        "8.2%",
+                        "8.4%",
+                        "9.4%"
+                    ]
+                ],
+                "Effects": []
+            }
+        },
+        "FavorStatType": [
+            "AttackPower",
+            "MaxHP"
+        ],
+        "FavorStatValue": [
+            [
+                3,
+                0
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                6,
+                52
+            ],
+            [
+                7,
+                63
+            ],
+            [
+                2,
+                10
+            ],
+            [
+                3,
+                16
+            ],
+            [
+                4,
+                26
+            ]
+        ],
+        "FavorAlts": [],
+        "MemoryLobby": [],
+        "MemoryLobbyBGM": 0,
+        "FurnitureInteraction": [
+            [],
+            [],
+            []
+        ],
+        "FavorItemTags": [],
+        "FavorItemUniqueTags": [],
+        "IsLimited": [
+            0,
+            0,
+            0
+        ],
+        "Weapon": {
+            "Name": "ライブラリールーラー",
+            "Desc": "シミコが使用するアサルトライフル。\n\n図書館以外の場所でも、規律を正すのに重宝する。",
+            "AdaptationType": "Street",
+            "AdaptationValue": 1,
+            "AttackPower1": 129,
+            "AttackPower100": 1294,
+            "MaxHP1": 600,
+            "MaxHP100": 6001,
+            "HealPower1": 0,
+            "HealPower100": 0,
+            "StatLevelUpType": "Standard"
+        },
+        "Gear": {},
+        "SkillExMaterial": [
+            [
+                3020,
+                120
+            ],
+            [
+                3021,
+                3020,
+                121,
+                250
+            ],
+            [
+                3022,
+                3021,
+                122,
+                251
+            ],
+            [
+                3023,
+                3022,
+                123,
+                252
+            ]
+        ],
+        "SkillExMaterialAmount": [
+            [
+                12,
+                16
+            ],
+            [
+                12,
+                18,
+                12,
+                29
+            ],
+            [
+                12,
+                18,
+                11,
+                25
+            ],
+            [
+                8,
+                18,
+                9,
+                21
+            ]
+        ],
+        "SkillMaterial": [
+            [
+                4020
+            ],
+            [
+                4020
+            ],
+            [
+                4021,
+                4020,
+                120
+            ],
+            [
+                4021,
+                121,
+                250
+            ],
+            [
+                4022,
+                4021,
+                121,
+                250
+            ],
+            [
+                4022,
+                122,
+                251
+            ],
+            [
+                4023,
+                4022,
+                123,
+                252
+            ],
+            [
+                4023,
+                123,
+                252
+            ]
+        ],
+        "SkillMaterialAmount": [
+            [
+                5
+            ],
+            [
+                8
+            ],
+            [
+                5,
+                12,
+                4
+            ],
+            [
+                8,
+                4,
+                11
+            ],
+            [
+                5,
+                12,
+                10,
+                17
+            ],
+            [
+                8,
+                2,
+                15
+            ],
+            [
+                8,
+                12,
+                4,
+                9
+            ],
+            [
+                12,
+                8,
+                14
+            ]
+        ],
+        "PotentialMaterial": 120,
+        "Source": "wikiru",
+        "DataPartial": true
     }
 }
